@@ -1,91 +1,40 @@
-# Created by https://www.toptal.com/developers/gitignore/api/matlab,c
-# Edit at https://www.toptal.com/developers/gitignore?templates=matlab,c
-
-### C ###
-# Prerequisites
-*.d
-
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-### MATLAB ###
-# Windows default autosave extension
+# Autosave files
 *.asv
-
-# OSX / *nix default autosave extension
 *.m~
+*.autosave
+*.slx.r*
+*.mdl.r*
 
-# Compiled MEX binaries (all platforms)
+# Derived content-obscured files
+*.p
+
+# Compiled MEX files
 *.mex*
 
 # Packaged app and toolbox files
 *.mlappinstall
 *.mltbx
 
+# Deployable archives
+*.ctf
+
 # Generated helpsearch folders
 helpsearch*/
 
-# Simulink code generation folders
+# Code generation folders
 slprj/
 sccprj/
-
-# Matlab code generation folders
 codegen/
 
-# Simulink autosave extension
-*.autosave
-
-# Simulink cache files
+# Cache files
 *.slxc
 
-# Octave session info
-octave-workspace
+# Cloud based storage dotfile
+.MATLABDriveTag
 
-# End of https://www.toptal.com/developers/gitignore/api/matlab,c
+# buildtool cache folder
+.buildtool/
+
+# SimBiology backup files
+*.sbproj.backup
+*.sbproj.bak
