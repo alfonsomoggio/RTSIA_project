@@ -1,163 +1,118 @@
-# Created by https://www.toptal.com/developers/gitignore/api/c,matlab,vivado,xilinxvivado
-# Edit at https://www.toptal.com/developers/gitignore?templates=c,matlab,vivado,xilinxvivado
+# ====================================================================
+# .gitignore for MATLAB, Simulink, HDL Coder & AMD/Xilinx Vivado
+# ====================================================================
 
-### C ###
-# Prerequisites
-*.d
+# --------------------------------------------------------------------
+# 1. MATLAB & Simulink Cache and Temporary Files
+# --------------------------------------------------------------------
+# Editor backups & temporary files
+*.asv
+*.m~
+*.autosave
+*.tmp
+*.bak
+*.original
 
-# Object files
+# Simulink cache, code generation and compilation artifacts
+slprj/
+sccprj/
+codegen/
+*.slxc
+checksumOfCache.mat
+varInfo.mat
+
+# Octave session info
+octave-workspace
+
+# MEX binaries
+*.mex*
+
+# HDL Coder build state, internal tracking, logs and helper scripts
+hdlcodegenstatus.mat
+hdlcodegenstatus.json
+hdlwfbuildstatus.mat
+*_log.mat
+annotate_port.m
+clearhighlighting.m
+criticalPathEstimated.m
+highlightCriticalPathEstimationOffendingBlocks.m
+_htmllib/
+html/
+*.html
+*.do
+*_map.txt
+hcv
+hcv.*
+
+# --------------------------------------------------------------------
+# 2. AMD / Xilinx Vivado Temporary & Intermediate Files
+# --------------------------------------------------------------------
+# Vivado session logs, journals and process traces
+*.jou
+*.backup.jou
+vivado*.jou
+*.log
+vivado*.log
+*.str
+*.vdi
+*.vds
+*.pb
+
+# Vivado generated download & helper scripts
+vivado_download.tcl
+
+# Vivado build runs, caches, temporary trees and packaged archives
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+.gen/
+.srcs/
+prj_ip/
+ipshared/
+hw_handoff/
+*.bda
+*.hwdef
+*.protoinst
+*.zip
+.Xil/
+
+# IP Core internal doc generated folder
+doc/
+
+# --------------------------------------------------------------------
+# 3. C / Embedded Coder / Vitis Build Artifacts
+# --------------------------------------------------------------------
 *.o
-*.ko
 *.obj
+*.ko
 *.elf
-
-# Linker output
-*.ilk
+*.d
 *.map
+*.ilk
 *.exp
-
-# Precompiled Headers
 *.gch
 *.pch
-
-# Libraries
 *.lib
 *.a
 *.la
 *.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
 *.so
 *.so.*
 *.dylib
-
-# Executables
+*.dll
 *.exe
 *.out
 *.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
 *.dSYM/
 *.su
 *.idb
 *.pdb
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-### MATLAB ###
-# Windows default autosave extension
-*.asv
-
-# OSX / *nix default autosave extension
-*.m~
-
-# Compiled MEX binaries (all platforms)
-*.mex*
-
-# Packaged app and toolbox files
-*.mlappinstall
-*.mltbx
-
-# Generated helpsearch folders
-helpsearch*/
-
-# Simulink code generation folders
-slprj/
-sccprj/
-
-# Matlab code generation folders
-codegen/
-
-# Simulink autosave extension
-*.autosave
-
-# Simulink cache files
-*.slxc
-
-# Octave session info
-octave-workspace
-
-### Vivado ###
-#########################################################################################################
-##	This is an example .gitignore file for Vivado, please treat it as an example as
-##	it might not be complete. In addition, XAPP 1165 should be followed.
-#########
-#Exclude all
-*
-!*/
-!.gitignore
-###########################################################################
-##	VIVADO
-#Source files:
-#Do NOT ignore VHDL, Verilog, block diagrams or EDIF files.
-!*.vhd
-!*.v
-!*.sv
-!*.bd
-!*.edif
-#IP files
-#.xci: synthesis and implemented not possible - you need to return back to the previous version to generate output products
-#.xci + .dcp: implementation possible but not re-synthesis
-#*.xci(www.spiritconsortium.org)
-!*.xci
-#.xcix: Core container file
-#.xcix: https://www.xilinx.com/support/documentation/sw_manuals/xilinx2016_2/ug896-vivado-ip.pdf (Page 41)
-!*.xcix
-#*.dcp(checkpoint files)
-!*.dcp
-!*.vds
-!*.pb
-#All bd comments and layout coordinates are stored within .ui
-!*.ui
-!*.ooc
-#System Generator
-!*.mdl
-!*.slx
-!*.bxml
-#Simulation logic analyzer
-!*.wcfg
-!*.coe
-#MIG
-!*.prj
-!*.mem
-#Project files
-#XPR  +  *.XML ? XPR (Files are merged into a single XPR file for 2014.1 version)
-#Do NOT ignore *.xpr files
-!*.xpr
-#Include *.xml files for 2013.4 or earlier version
-!*.xml
-#Constraint files
-#Do NOT ignore *.xdc files
-!*.xdc
-#TCL - files
-!*.tcl
-#Journal - files
-!*.jou
-#Reports
-!*.rpt
-!*.txt
-!*.vdi
-#C-files
-!*.c
-!*.h
-!*.elf
-!*.bmm
-!*.xmp
-
-### XilinxVivado ###
-#.xci: IP-core property file with core container disabled
-#*.dcp (checkpoint files: better be ignored!)
-#!*.dcp
-
-# End of https://www.toptal.com/developers/gitignore/api/c,matlab,vivado,xilinxvivado
+# Embedded Coder auto-generated RTW folders
+*_ert_rtw/
+*.pdf
+*.png
+*.mat
