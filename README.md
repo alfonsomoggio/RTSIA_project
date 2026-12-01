@@ -402,4 +402,5 @@ In this configuration a kernel module named **MemGuard** was loaded into the hos
    ```bash
    sudo cpupower frequency-set -g performance
    gcc -O2 -IMPC_DUT_ert_rtw main_rt.c rt_metrics.c MPC_DUT_ert_rtw/MPC_DUT.c -o main_rt -lm
-   sudo chrt -f 98 taskset -c 3 ./main_rt 10000 20000 metrics.csv  ```
+   sudo chrt -f 98 taskset -c 3 ./main_rt 10000 20000 metrics.csv
+   ```
