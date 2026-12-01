@@ -1,0 +1,42 @@
+# Traccia elaborato
+*.pdf
+
+# Artefatti generati da build_cl_<F>k.m (rigenerabili con matlab -batch)
+mpc_cl_*.slx
+*_results.mat
+*.slxc
+slprj/
+hdlsrc/
+codegen/
+
+# Codici generati da MATLAB (versionati solo i .c/.h di MPC_DUT)
+**/*_ert_rtw/*
+!/MPC_DUT_ert_rtw/*.c
+!/MPC_DUT_ert_rtw/*.h
+
+*.asv
+*.autosave
+hdl_prj/
+
+# Ambiente locale
+.venv/
+
+# Artefatti di HDL Workflow Advisor (rigenerati a ogni run)
+gm_*_interface.*
+gs_*_interface.m
+gs_*_setup.m
+*.elf
+
+# Risulati elaborazione
+*.png
+*.csv
+
+# Eseguibile
+main_rt
+
+# Guest KVM
+*.qcow2
+
+# Codici generati da MATLAB
+!MPC_DUT_ert_rtw/*.c
+!MPC_DUT_ert_rtw/*.h
